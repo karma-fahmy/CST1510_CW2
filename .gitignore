@@ -1,0 +1,11 @@
+# Files that should never be uploaded
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.pytest_cache/
+.DS_Store
+.env
+DATA/app.db
+DATA/users.txt
+.streamlit/secrets.toml
+practice/
