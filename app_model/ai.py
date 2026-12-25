@@ -31,7 +31,7 @@ def build_data_summary(df, sample_rows=5):
     """
     lines = [f"The dataset has {len(df)} rows and these columns: {', '.join(df.columns)}."]
 
-    numbers = df.select_dtypes("number").drop(columns=["row_id"], errors="ignore")
+    numbers = df.select_dtypes("number").drop(columns=["row_id", "id"], errors="ignore")
     if not numbers.empty:
         lines.append("Numeric columns (count, mean, min, max):")
         lines.append(numbers.describe().loc[["count", "mean", "min", "max"]].round(2).to_string())

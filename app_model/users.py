@@ -65,6 +65,14 @@ def delete_user(conn, username):
     conn.commit()
 
 
+def is_admin(conn, username, admin_name=None):
+    """True for the admin named in the settings, or a user whose stored role is 'admin'."""
+    user = get_user(conn, username)
+    if user is None:
+        return False
+    return user[3] == "admin" or (admin_name is not None and user[1].lower() == admin_name.lower())
+
+
 # ---- register and log in (Week 9, now using the database) --------------------
 
 def register_user(conn, username, password):
@@ -96,6 +104,8 @@ def migrate_users_file(conn, path):
     added = 0
     with open(path, "r") as file:
         for line in file:
+            if not line.strip():
+                continue
             name, password_hash = line.strip().split(",", 1)
             if get_user(conn, name) is None:
                 add_user(conn, name, password_hash)
