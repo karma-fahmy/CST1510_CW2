@@ -88,7 +88,7 @@ def show_magnitude_map(df):
                          longitude=float(points["longitude"].iloc[0]),
                          zoom=4 if len(points) == 1 else 1)
     tooltip = {"text": "{place}\nMagnitude {mag}\nDepth {depth_km} km\n{time}"}
-    st.pydeck_chart(pdk.Deck(layers=[layer], initial_view_state=view, tooltip=tooltip, map_style=None))
+    st.pydeck_chart(pdk.Deck(layers=[layer], initial_view_state=view, tooltip=tooltip, map_style=pdk.map_styles.CARTO_LIGHT))
     st.caption("Hover over a dot for details. Yellow: below 4. Orange: 4 to 4.9. Red: 5 and above.")
     if picked:
         st.dataframe(points[["place", "mag", "depth_km", "time"]], hide_index=True)
@@ -124,7 +124,7 @@ def show_covid_map(df):
                          longitude=float(points["longitude"].iloc[0]),
                          zoom=3 if len(points) == 1 else 1)
     tooltip = {"text": "{country}\nCases {cases}\nDeaths {deaths}\nActive {active}"}
-    st.pydeck_chart(pdk.Deck(layers=[layer], initial_view_state=view, tooltip=tooltip, map_style=None))
+    st.pydeck_chart(pdk.Deck(layers=[layer], initial_view_state=view, tooltip=tooltip, map_style=pdk.map_styles.CARTO_LIGHT))
     st.caption("Hover over a dot for details. Yellow: under 1 million cases. Orange: 1 to 10 million. "
                "Red: 10 million or more.")
     if picked:

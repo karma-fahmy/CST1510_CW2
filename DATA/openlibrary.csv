@@ -65,8 +65,8 @@ id,subject,title,author,language,edition_count,first_publish_year
 /works/OL20128158W,fantasy,Gideon the Ninth,Tamsyn Muir,eng,7,2019
 /works/OL21703979W,fantasy,A Court of Silver Flames,Sarah J. Maas,ger,19,2021
 /works/OL17710016W,fantasy,Exile,Shannon Messenger,eng,18,2012
-/works/OL1946687W,fantasy,The Path of Daggers,Robert Jordan,eng,32,1998
 /works/OL71124W,fantasy,The Last Battle,C. S. Lewis,vie,107,1956
+/works/OL1946687W,fantasy,The Path of Daggers,Robert Jordan,eng,32,1998
 /works/OL17714885W,fantasy,A Gathering of Shadows,V. E. Schwab,eng,20,2016
 /works/OL453680W,fantasy,The Light Fantastic,Terry Pratchett,fre,60,1986
 /works/OL27482W,fantasy,The Hobbit,J.R.R. Tolkien,dut,483,1937
@@ -79,7 +79,7 @@ id,subject,title,author,language,edition_count,first_publish_year
 /works/OL8400952W,fantasy,Last Argument of Kings,Joe Abercrombie,spa,19,2008
 /works/OL19075624W,fantasy,Nevernight,Jay Kristoff,spa,22,2016
 /works/OL5685119W,fantasy,Storm Front,Jim Butcher,ger,22,2000
-/works/OL149200W,fantasy,Song of Susannah,Stephen King,eng,47,1999
+/works/OL149200W,fantasy,Song of Susannah,Stephen King,dut,47,1999
 /works/OL17834026W,fantasy,Oathbringer,Brandon Sanderson,pol,18,2017
 /works/OL2577481W,fantasy,Czas pogardy,Andrzej Sapkowski,ger,28,1995
 /works/OL19623241W,fantasy,The City of Brass,Shannon A. Chakraborty,eng,14,2017
@@ -206,7 +206,6 @@ id,subject,title,author,language,edition_count,first_publish_year
 /works/OL35267258W,cybersecurity,CISSP Exam Practice Tests - Covering all domains - 1000 Ques - 2023,,,1,2023
 /works/OL38977515W,cybersecurity,Elementary Information Security,,,1,2024
 /works/OL27731067W,cybersecurity,CYBERBIOSECURITY,Prof.Dr.Daniel Cebo,,2,2022
-/works/OL28766278W,cybersecurity,Kyberuhkia ja somesotaa,Petteri Järvinen,fin,1,2018
 /works/OL41081691W,cybersecurity,Metadata,"Scott, James",eng,1,2017
 /works/OL42711600W,cybersecurity,Cybersecurity - Attack and Defense Strategies,Erdal Ozkaya,,1,2018
 /works/OL46088677W,cybersecurity,Digital Security in Layers,Danilo Gouveia,,1,2025
@@ -221,6 +220,7 @@ id,subject,title,author,language,edition_count,first_publish_year
 /works/OL42787285W,cybersecurity,Whispers of the Digital Abyss,Rumel Ahmed,eng,2,2025
 /works/OL44437563W,cybersecurity,How They Hack You?!,Victor M. Christiansenn,,1,2025
 /works/OL38414534W,cybersecurity,The Intelligence Technology and Big Eye Secrets,Karwan Mustafa Kareem,,1,2023
+/works/OL28766278W,cybersecurity,Kyberuhkia ja somesotaa,Petteri Järvinen,fin,1,2018
 /works/OL38057991W,cybersecurity,The Intelligence Technology and Big Eye Secrets,Karwan Mustafa Kareem,eng,1,2023
 /works/OL23166441W,cybersecurity,Facilitating cyber threat information sharing and partnering with the private sector to protect critical infrastructure,"United States. Congress. House. Committee on Homeland Security. Subcommittee on Cybersecurity, Infrastructure Protection, and Security Technologies",eng,1,2013
 /works/OL22949864W,cybersecurity,Industry perspectives on the President's cybersecurity information-sharing proposal,"United States. Congress. House. Committee on Homeland Security. Subcommittee on Cybersecurity, Infrastructure Protection, and Security Technologies",eng,1,2015
@@ -364,11 +364,11 @@ id,subject,title,author,language,edition_count,first_publish_year
 /works/OL1418250W,non-fiction,The Son of Tarzan,Edgar Rice Burroughs,eng,59,1915
 /works/OL10673097W,non-fiction,The ship who searched,Anne McCaffrey,eng,7,1992
 /works/OL111746W,non-fiction,The Lincoln Lawyer (Mickey Haller #1),Michael Connelly,eng,59,1895
+/works/OL893958W,non-fiction,Salammbô,Gustave Flaubert,dut,240,1863
 /works/OL1983087W,non-fiction,Biology,Neil Alexander Campbell,fre,57,1987
 /works/OL1417916W,non-fiction,"The Beasts of Tarzan (Classic Ace SF, F-203)",Edgar Rice Burroughs,eng,188,1914
 /works/OL116565W,non-fiction,"Good dog, Carl",Alexandra Day,eng,12,1985
 /works/OL80864W,non-fiction,Orn,Piers Anthony,ger,13,1970
-/works/OL893958W,non-fiction,Salammbô,Gustave Flaubert,dut,240,1863
 /works/OL69302W,non-fiction,My Teacher Is an Alien,Bruce Coville,eng,27,1989
 /works/OL857189W,non-fiction,Effi Briest,Theodor Fontane,ger,170,1894
 /works/OL45429W,non-fiction,Rotkäppchen,Charles Perrault,ger,41,1945
