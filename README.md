@@ -8,7 +8,7 @@ Log in (or register), explore data from four APIs (earthquakes, COVID-19, GitHub
     python load_data.py         # put it in the database
     streamlit run main.py       # start the app
 
-To use the Ask AI page, copy `.streamlit/secrets.toml.example` to `.streamlit/secrets.toml` and put your key in it (never upload that file).
+To use the Ask AI page, copy `.streamlit/secrets.toml.example` to `.streamlit/secrets.toml` and put your key in it (never upload that file) (make sure that the API key is from groq).
 
 ## Admin rights
 Only admins can use Manage. Register, then run `python make_admin.py USERNAME`, or add your username to `.streamlit/secrets.toml` after you register.
