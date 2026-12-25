@@ -3,10 +3,10 @@
 Log in (or register), explore data from four APIs (earthquakes, COVID-19, GitHub, Open Library) and ask questions about it using the AI feature included in the app.
 
 ## Run it
-python -m pip install -r requirements.txt
-python fetch_data.py        # get the data from the API
-python load_data.py         # put it in the database
-streamlit run main.py       # start the app
+    python -m pip install -r requirements.txt
+    python fetch_data.py        # get the data from the API
+    python load_data.py         # put it in the database
+    streamlit run main.py       # start the app
 
 To use the Ask AI page, copy `.streamlit/secrets.toml.example` to `.streamlit/secrets.toml` and put your key in it (never upload that file).
 
