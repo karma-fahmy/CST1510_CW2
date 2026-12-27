@@ -41,10 +41,6 @@ class Dataset:
             print("Could not get the data:", error)
             return None
 
-    def clean(self, df):
-        """Extra cleaning. The base class has none; subclasses override this."""
-        return df
-
     def tidy(self, data):
         """Turn the JSON reply into a clean table."""
         records = data[self.records_key] if self.records_key else data
