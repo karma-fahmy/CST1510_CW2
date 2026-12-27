@@ -5,7 +5,7 @@ views.py - the four screens (Data, Dashboard, Manage, Ask AI), shared by every A
 import os
 
 import pandas as pd
-import pydeck as pdk
+import plotly.express as px
 import streamlit as st
 
 from app_model.ai import AI_PROVIDER, ask_ai
@@ -58,6 +58,23 @@ def show_data(table):
     conn.close()
 
 
+def draw_map(points, name, colour, details, one_picked):
+    """An outline world map that works without WebGL. Hover over a dot for its details."""
+    colours = {"5 and above": "#d62728", "4 to 4.9": "#ff7f0e", "below 4": "#f2c200",
+               "10 million or more": "#d62728", "1 to 10 million": "#ff7f0e", "under 1 million": "#f2c200"}
+    fig = px.scatter_geo(points, lat="latitude", lon="longitude", size="size", color=colour,
+                         color_discrete_map=colours, hover_name=name, size_max=25,
+                         hover_data={**details, "size": False, colour: False,
+                                     "latitude": False, "longitude": False})
+    fig.update_traces(marker_sizemin=4)
+    fig.update_geos(projection_type="natural earth", showcountries=True, showland=True, landcolor="#e5e5e5")
+    if one_picked:          # zoom in on a single choice
+        fig.update_geos(center={"lat": points["latitude"].iloc[0], "lon": points["longitude"].iloc[0]},
+                        projection_scale=4)
+    fig.update_layout(height=550, margin={"l": 0, "r": 0, "t": 0, "b": 0}, legend_title_text="")
+    st.plotly_chart(fig)
+
+
 def show_magnitude_map(df):
     """A map where you can pick earthquakes, and hover over a dot to see which one it is."""
     st.subheader("Magnitude map")
@@ -77,19 +94,11 @@ def show_magnitude_map(df):
         points = points[points["row_id"].isin(picked)]
 
     points = points[["place", "mag", "time", "depth_km", "latitude", "longitude"]].copy()
-    points["radius"] = 2 ** points["mag"] * 1000          # metres
-    points["color"] = [
-        [214, 39, 40, 180] if m >= 5 else [255, 127, 14, 180] if m >= 4 else [242, 194, 0, 180]
-        for m in points["mag"]
-    ]
-    layer = pdk.Layer("ScatterplotLayer", data=points, get_position=["longitude", "latitude"],
-                      get_radius="radius", get_fill_color="color", radius_min_pixels=4, pickable=True)
-    view = pdk.ViewState(latitude=float(points["latitude"].iloc[0]),
-                         longitude=float(points["longitude"].iloc[0]),
-                         zoom=4 if len(points) == 1 else 1)
-    tooltip = {"text": "{place}\nMagnitude {mag}\nDepth {depth_km} km\n{time}"}
-    st.pydeck_chart(pdk.Deck(layers=[layer], initial_view_state=view, tooltip=tooltip, map_style=pdk.map_styles.CARTO_LIGHT))
-    st.caption("Hover over a dot for details. Yellow: below 4. Orange: 4 to 4.9. Red: 5 and above.")
+    points["size"] = 2 ** points["mag"]          # stronger earthquakes get bigger dots
+    points["strength"] = ["5 and above" if m >= 5 else "4 to 4.9" if m >= 4 else "below 4"
+                          for m in points["mag"]]
+    draw_map(points, name="place", colour="strength",
+             details={"mag": True, "depth_km": True, "time": True}, one_picked=len(picked) == 1)
     if picked:
         st.dataframe(points[["place", "mag", "depth_km", "time"]], hide_index=True)
 
@@ -112,21 +121,11 @@ def show_covid_map(df):
         points = points[points["row_id"].isin(picked)]
 
     points = points[["country", "cases", "deaths", "active", "latitude", "longitude"]].copy()
-    points["radius"] = points["cases"] ** 0.5 * 100          # metres; area grows with cases
-    points["color"] = [
-        [214, 39, 40, 180] if c >= 10_000_000 else [255, 127, 14, 180] if c >= 1_000_000
-        else [242, 194, 0, 180] for c in points["cases"]
-    ]
-    layer = pdk.Layer("ScatterplotLayer", data=points, get_position=["longitude", "latitude"],
-                      get_radius="radius", get_fill_color="color", radius_min_pixels=4,
-                      radius_max_pixels=40, pickable=True)
-    view = pdk.ViewState(latitude=float(points["latitude"].iloc[0]),
-                         longitude=float(points["longitude"].iloc[0]),
-                         zoom=3 if len(points) == 1 else 1)
-    tooltip = {"text": "{country}\nCases {cases}\nDeaths {deaths}\nActive {active}"}
-    st.pydeck_chart(pdk.Deck(layers=[layer], initial_view_state=view, tooltip=tooltip, map_style=pdk.map_styles.CARTO_LIGHT))
-    st.caption("Hover over a dot for details. Yellow: under 1 million cases. Orange: 1 to 10 million. "
-               "Red: 10 million or more.")
+    points["size"] = points["cases"]
+    points["level"] = ["10 million or more" if c >= 10_000_000 else "1 to 10 million" if c >= 1_000_000
+                       else "under 1 million" for c in points["cases"]]
+    draw_map(points, name="country", colour="level",
+             details={"cases": True, "deaths": True, "active": True}, one_picked=len(picked) == 1)
     if picked:
         st.dataframe(points[["country", "cases", "deaths", "active"]], hide_index=True)
 

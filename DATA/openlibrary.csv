@@ -46,7 +46,7 @@ id,subject,title,author,language,edition_count,first_publish_year
 /works/OL516728W,fantasy,The Crystal Shard,R. A. Salvatore,ger,21,1988
 /works/OL34028551W,fantasy,Iron Flame,Rebecca Yarros,fre,14,2023
 /works/OL80870W,fantasy,A Spell for Chameleon,Piers Anthony,fre,25,1977
-/works/OL17627845W,fantasy,The Girl Who Drank the Moon,Kelly Regan Barnhill,cat,27,2016
+/works/OL17627845W,fantasy,The Girl Who Drank the Moon,Kelly Regan Barnhill,ger,27,2016
 /works/OL453658W,fantasy,Mort,Terry Pratchett,eng,61,1987
 /works/OL27090610W,fantasy,The Ballad of Never After,Stephanie Garber,spa,12,2022
 /works/OL1946682W,fantasy,New Spring,Robert Jordan,tur,37,2004
@@ -99,6 +99,106 @@ id,subject,title,author,language,edition_count,first_publish_year
 /works/OL21101115W,fantasy,House of Sky and Breath,Sarah J. Maas,por,10,2022
 /works/OL17718538W,fantasy,Queen of Shadows,Sarah J. Maas,tur,21,2015
 /works/OL7924099W,fantasy,Crossroads of Twilight,Robert Jordan,spa,36,1995
+/works/OL14909099W,history,Debt,David Graeber,fre,13,2011
+/works/OL1073898W,history,The Story of Philosophy,Will Durant,eng,150,1926
+/works/OL50283W,history,A People's History of the United States,Howard Zinn,spa,50,1980
+/works/OL18170596W,history,Ringkasan sejarat filsafat,K. Bertens,eng,1,1975
+/works/OL47181W,history,The Rise and Fall of the Third Reich,William L. Shirer,heb,94,1734
+/works/OL15683250W,history,Capitalist Realism,Mark Fisher,por,8,2009
+/works/OL1810842W,history,The great conversation,Norman Melchert,eng,37,1991
+/works/OL244537W,history,The Art of War,孙武 (Sun Tzu),cmn,1551,1900
+/works/OL1751683W,history,Freedom at Midnight,Dominique Lapierre,eng,48,1975
+/works/OL17075811W,history,Sapiens,Yuval Noah Harari,rum,87,2011
+/works/OL495659W,history,The Age of Revolution,Eric Hobsbawm,eng,66,1962
+/works/OL3477033W,history,A history of the modern world,R. R. Palmer,eng,23,1950
+/works/OL17917961W,history,21 Lessons for the 21st Century,Yuval Noah Harari,fre,33,2018
+/works/OL307247W,history,Bumi Manusia,Pramoedya Ananta Toer,fre,18,1972
+/works/OL1073956W,history,The Lessons of History,Will Durant,chi,26,1968
+/works/OL1894813W,history,Postwar,Tony Judt,und,22,2005
+/works/OL176193W,history,The Unfinished Nation,Alan Brinkley,eng,49,1993
+/works/OL296039W,history,The discovery of India,Jawaharlal Nehru,eng,44,1946
+/works/OL3900754W,history,Art,Frederick Hartt,eng,37,1969
+/works/OL24663287W,history,The Dawn of Everything,David Graeber,ger,19,2021
+/works/OL17732W,history,Bible de Jérusalem,Anonymous,hun,6117,1200
+/works/OL29921W,history,Art history,Marilyn Stokstad,eng,46,1995
+/works/OL296153W,history,Letters from a father to his daughter,Jawaharlal Nehru,tam,15,1930
+/works/OL2024851W,history,The Enduring Vision,Paul S. Boyer,eng,110,1987
+/works/OL4289172W,history,Traditions & encounters,Jerry H. Bentley,eng,44,1999
+/works/OL42401064W,history,Everything Is Tuberculosis,John Green,eng,8,2025
+/works/OL13015026W,history,An echo in the darkness,Francine Rivers,spa,17,1994
+/works/OL1719867W,history,History of art,H. W. Janson,eng,48,1962
+/works/OL1088357W,history,A History of Western Philosophy,Bertrand Russell,eng,15,1945
+/works/OL39379W,history,A Room of One's Own,Virginia Woolf,chi,304,1929
+/works/OL17641518W,history,ההיסטוריה של המחר,Yuval Noah Harari,fre,39,2015
+/works/OL1105382W,history,La conquête du pain,Peter Kropotkin,spa,151,1892
+/works/OL863779W,history,Letters on demonology and witchcraft,Sir Walter Scott,eng,32,1830
+/works/OL19666939W,history,The Silk Roads,Peter Frankopan,eng,18,2015
+/works/OL2330507W,history,Mga gunita ng himagsikan,Emilio Aguinaldo,tgl,1,1998
+/works/OL1926995W,history,The Palace of Illusions,Chitra Banerjee Divakaruni,eng,3,2008
+/works/OL74126W,history,The Mother Tongue,Bill Bryson,chi,29,1656
+/works/OL3392002W,history,Der Untergang des Abendlandes,Oswald Spengler,ger,139,1918
+/works/OL1101827W,history,"History of Egypt, Chaldea, Syria, Babylonia, And Assyria",Gaston Maspero,eng,27,1901
+/works/OL360027W,history,A history of India,Romila Thapar,eng,8,1965
+/works/OL17340134W,history,SPQR,Mary Beard,por,16,2015
+/works/OL2701044W,history,History of Africa,Kevin Shillington,eng,12,1989
+/works/OL3280813W,history,Islam,Karen Armstrong,spa,13,2000
+/works/OL1629183W,history,History of the Filipino People,Teodoro A. Agoncillo,eng,4,1969
+/works/OL106813W,history,Lies My Teacher Told Me,James W. Loewen,spa,29,1994
+/works/OL3378547W,history,A Distant Mirror,Barbara Tuchman,ger,47,1600
+/works/OL1784164W,history,Rizal without the overcoat,Ambeth R. Ocampo,eng,3,1990
+/works/OL74123W,history,A Walk in the Woods,Bill Bryson,ger,35,1997
+/works/OL629052W,history,Manifest der Kommunistischen Partei,Karl Marx,und,461,1848
+/works/OL1847023W,history,The worldly philosophers,Robert L. Heilbroner,spa,67,1953
+/works/OL15678068W,history,Ἱστορίαι,Ἡρόδοτος,chi,285,1494
+/works/OL15540668W,history,The Emperor of All Maladies,Siddhartha Mukherjee,chi,29,2010
+/works/OL22840884W,history,The India Way,S. Jaishankar,eng,3,2020
+/works/OL1661263W,history,The world of William Penn,Genevieve Foster,eng,4,1973
+/works/OL1108523W,history,A Study of History,Arnold J. Toynbee,eng,121,1900
+/works/OL1417723W,history,The Eagle of the Ninth. 1400 Grundwörter.,Rosemary Sutcliff,und,33,1954
+/works/OL5911681W,history,Tragedy and hope,Carroll Quigley,eng,10,1966
+/works/OL792952W,history,The ascent of money,Niall Ferguson,eng,17,2008
+/works/OL804233W,history,Sleep walkers,Arthur Koestler,eng,26,1959
+/works/OL686193W,history,The story of art,E. H. Gombrich,dan,44,1950
+/works/OL78871W,history,Twelve years a slave,Solomon Northup,chi,1029,1853
+/works/OL1138722W,history,What happened in history,V. Gordon Childe,chi,37,1942
+/works/OL276558W,history,"Guns, Germs, and Steel",Jared Diamond,fre,61,1997
+/works/OL52264W,history,The Outline of History,H. G. Wells,yid,81,1919
+/works/OL19597448W,history,Documentary sources of Philippine history,Gregorio F. Zaide,eng,1,1990
+/works/OL2547245W,history,The Destruction of black civilisation,Chancellor Williams,eng,13,1971
+/works/OL1285005W,history,History of the Decline and Fall of the Roman Empire Complete and Unabridged,Edward Gibbon,spa,222,1776
+/works/OL17778665W,history,Killers of the Flower Moon,David Grann,spa,19,2017
+/works/OL20046443W,history,The daily stoic,Ryan Holiday,eng,1,2016
+/works/OL25676W,history,"The influence of sea power upon history, 1660-1783",Alfred Thayer Mahan,eng,61,1890
+/works/OL20693243W,history,America,David E. Shi,eng,45,2000
+/works/OL1597257W,history,"The Muqaddimah, an introduction to history",Ibn Khaldūn,ind,54,1858
+/works/OL17710110W,history,On Tyranny,Timothy Snyder,nob,21,2017
+/works/OL15090363W,history,America,Mary Lynn Rampolla,eng,45,1998
+/works/OL3617884W,history,The Great Transformation,Karl Polanyi,fre,33,1944
+/works/OL74128W,history,A short history of nearly everything,Bill Bryson,fre,57,2003
+/works/OL1784079W,history,Philippine history and government,Gregorio F. Zaide,eng,3,1938
+/works/OL18151172W,history,"Ancient, Medieval, and Non-European Art",Helen Gardner,eng,17,1980
+/works/OL2859092W,history,A history of Western architecture,David Watkin,eng,10,1986
+/works/OL8772290W,history,Discovering Classical Music,Ian Christians,eng,125,1991
+/works/OL46267W,history,A short history of chemistry,Isaac Asimov,spa,8,1965
+/works/OL1073918W,history,The Story of Civilization I,Will Durant,eng,38,1935
+/works/OL15380640W,history,The Warmth of Other Suns,Isabel Wilkerson,eng,13,2010
+/works/OL480820W,history,America,George Brown Tindall,eng,66,1984
+/works/OL307178W,history,Anak Semua Bangsa,Pramoedya Ananta Toer,ind,13,1973
+/works/OL17319394W,history,Siete breves lecciones de física,Carlo Rovelli,chi,13,2014
+/works/OL1077895W,history,A history of ancient and early medieval India,Upinder Singh,eng,3,2008
+/works/OL1805115W,history,Give Me Liberty!,Eric Foner,eng,12,2004
+/works/OL57276W,history,After the fact,James West Davidson,eng,22,1981
+/works/OL156948W,history,American Odyssey,Gary B. Nash,eng,10,1991
+/works/OL36818W,history,La dame de Monsoreau,Alexandre Dumas,eng,130,1840
+/works/OL27512W,history,Tree and Leaf,J.R.R. Tolkien,spa,24,1964
+/works/OL3226092W,history,Prehispanic source materials for the study of Philippine history,William Henry Scott,eng,1,1984
+/works/OL3477595W,history,"Götter, Gräber und Gelehrte",C. W. Ceram,pol,115,1949
+/works/OL10940694W,history,Tragedy of Hyderabad,Mir Laik Ali,eng,1,1962
+/works/OL1968364W,history,The Art of Seduction,Robert Greene,eng,17,2001
+/works/OL698173W,history,Las venas abiertas de América Latina,Eduardo Galeano,fre,48,1971
+/works/OL88875W,history,Aspects of the novel,E. M. Forster,eng,59,1927
+/works/OL71587W,history,Before the Mayflower,Lerone Bennett,eng,52,1960
+/works/OL210644W,history,The laws of human nature,"Wheeler, Raymond Holder",eng,2,1931
 /works/OL1983087W,science,Biology,Neil Alexander Campbell,fre,57,1987
 /works/OL17610507W,science,Death's End (The Three-Body Problem Series Book 3),刘慈欣,chi,27,2010
 /works/OL7967812W,science,Roadside Picnic,Аркадий Стругацкий,fre,22,1978
@@ -144,7 +244,7 @@ id,subject,title,author,language,edition_count,first_publish_year
 /works/OL8514692W,science,Blindsight,Peter Watts,chi,20,2006
 /works/OL17062642W,science,Ancillary Sword,Ann Leckie,eng,11,2014
 /works/OL19552275W,science,Brief Answers to the Big Questions,Stephen Hawking,pol,17,2014
-/works/OL893502W,science,Heretics of Dune,Frank Herbert,spa,48,1984
+/works/OL893502W,science,Heretics of Dune,Frank Herbert,rus,48,1984
 /works/OL46309W,science,Second Foundation,Isaac Asimov,spa,81,1953
 /works/OL1975705W,science,A Deepness in the Sky (Zones of Thought),Vernor Vinge,eng,10,1999
 /works/OL59740W,science,Starship Troopers,Robert A. Heinlein,fre,61,1959
@@ -171,7 +271,7 @@ id,subject,title,author,language,edition_count,first_publish_year
 /works/OL17267881W,science,三体,刘慈欣,eng,46,2008
 /works/OL3502985W,science,Discrete Mathematics with Applications,Susanna S. Epp,eng,17,1990
 /works/OL893414W,science,Dune,Frank Herbert,spa,156,1965
-/works/OL46395W,science,The Gods Themselves,Isaac Asimov,fre,49,1972
+/works/OL46395W,science,The Gods Themselves,Isaac Asimov,ger,49,1972
 /works/OL1911334W,science,The Chrysalids,John Wyndham,eng,37,1955
 /works/OL52256W,science,A Modern Utopia,H. G. Wells,spa,102,1900
 /works/OL8339333W,science,Use of Weapons,Iain Banks,eng,16,1990
@@ -194,11 +294,11 @@ id,subject,title,author,language,edition_count,first_publish_year
 /works/OL510428W,science,The Ringworld throne,Larry Niven,ger,11,1996
 /works/OL21802553W,science,Shatter Me Complete Collection,Tahereh Mafi,eng,4,2011
 /works/OL450063W,science,"Frankenstein; or, The Modern Prometheus",Mary Shelley,hun,2190,1818
+/works/OL24593432W,science,Dungeon Crawler Carl,Matt Dinniman,eng,14,2020
 /works/OL100779W,science,The player of games,Iain Banks,eng,23,1988
 /works/OL11374287W,science,I Am Legend,Richard Matheson,rus,56,1954
 /works/OL64365W,science,Brave New World,Aldous Huxley,dut,723,1932
 /works/OL17091839W,science,The Martian,Andy Weir,rum,75,2011
-/works/OL307247W,science,Bumi Manusia,Pramoedya Ananta Toer,fre,18,1972
 /works/OL27892978W,cybersecurity,Red Team Blues,Cory Doctorow,eng,9,2023
 /works/OL21686153W,cybersecurity,Cyberjutsu,Ben McCarty,eng,1,2020
 /works/OL17590196W,cybersecurity,Seguridad en redes,Alejandro Corletti Estrada,spa,1,2016
@@ -218,9 +318,9 @@ id,subject,title,author,language,edition_count,first_publish_year
 /works/OL28057578W,cybersecurity,Cybersecurity Maturity Model Certification (CMMC) - a Pocket Guide,William Gamble,eng,2,2020
 /works/OL39529445W,cybersecurity,Advanced Persistent Threats in Cybersecurity – Cyber Warfare,Nicolae Sfetcu,,1,2024
 /works/OL42787285W,cybersecurity,Whispers of the Digital Abyss,Rumel Ahmed,eng,2,2025
+/works/OL28766278W,cybersecurity,Kyberuhkia ja somesotaa,Petteri Järvinen,fin,2,2018
 /works/OL44437563W,cybersecurity,How They Hack You?!,Victor M. Christiansenn,,1,2025
 /works/OL38414534W,cybersecurity,The Intelligence Technology and Big Eye Secrets,Karwan Mustafa Kareem,,1,2023
-/works/OL28766278W,cybersecurity,Kyberuhkia ja somesotaa,Petteri Järvinen,fin,1,2018
 /works/OL38057991W,cybersecurity,The Intelligence Technology and Big Eye Secrets,Karwan Mustafa Kareem,eng,1,2023
 /works/OL23166441W,cybersecurity,Facilitating cyber threat information sharing and partnering with the private sector to protect critical infrastructure,"United States. Congress. House. Committee on Homeland Security. Subcommittee on Cybersecurity, Infrastructure Protection, and Security Technologies",eng,1,2013
 /works/OL22949864W,cybersecurity,Industry perspectives on the President's cybersecurity information-sharing proposal,"United States. Congress. House. Committee on Homeland Security. Subcommittee on Cybersecurity, Infrastructure Protection, and Security Technologies",eng,1,2015
@@ -327,7 +427,7 @@ id,subject,title,author,language,edition_count,first_publish_year
 /works/OL5720428W,coding,Netter's atlas of human anatomy for CPT coding,Celeste G. Kirschner,eng,3,2004
 /works/OL2129241W,coding,Bürgerliches Gesetzbuch,Otto Palandt,ger,34,1957
 /works/OL16796929W,coding,The Dead of Night,Peter Lerangis,eng,2,2012
-/works/OL14987734W,coding,"The Sword Thief (The 39 Clues, #3)",Peter Lerangis,eng,2,2009
+/works/OL14987734W,coding,The Sword Thief,Peter Lerangis,eng,2,2009
 /works/OL8335508W,coding,Orange County street guide & directory,Thomas Bros. Maps,eng,12,1986
 /works/OL7847781W,coding,Commentaire théorique & pratique du Code civil,Théophile Huc,fre,18,1892
 /works/OL8087916W,coding,Elements of Algebraic Coding Theory,L.R. Vermani,eng,1,1996
